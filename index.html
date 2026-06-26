@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saad Tmimi — Ingénieur Informatique & Réseaux</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Ambient particles -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <span class="nav-logo">S.T</span>
+        <ul class="nav-links">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#formation">Formation</a></li>
+          <li><a href="#experience">Expérience</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#distinctions">Distinctions</a></li>
+          <li><a href="#loisirs">À propos</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero">
+      <div class="hero-inner">
+        <!-- Occult circle SVG -->
+        <div class="occult-wrapper">
+          <svg
+            class="occult-ring ring-outer"
+            viewBox="0 0 400 400"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="200"
+              cy="200"
+              r="185"
+              fill="none"
+              stroke="#C9A84C"
+              stroke-width="1"
+              stroke-dasharray="8 6"
+              opacity="0.5"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="170"
+              fill="none"
+              stroke="#8B1A1A"
+              stroke-width="0.5"
+              opacity="0.4"
+            />
+            <!-- Runes around the outer ring -->
+            <text
+              x="200"
+              y="20"
+              text-anchor="middle"
+              fill="#C9A84C"
+              font-size="11"
+              font-family="Cinzel"
+              opacity="0.7"
+            >
+              ✦ SAPIENTIA ✦
+            </text>
+            <text
+              x="380"
+              y="207"
+              text-anchor="middle"
+              fill="#C9A84C"
+              font-size="11"
+              font-family="Cinzel"
+              opacity="0.7"
+              transform="rotate(90 380 200)"
+            >
+              ✦ RATIO ✦
+            </text>
+            <text
+              x="200"
+              y="398"
+              text-anchor="middle"
+              fill="#C9A84C"
+              font-size="11"
+              font-family="Cinzel"
+              opacity="0.7"
+            >
+              ✦ FORTITUDO ✦
+            </text>
+            <text
+              x="20"
+              y="207"
+              text-anchor="middle"
+              fill="#C9A84C"
+              font-size="11"
+              font-family="Cinzel"
+              opacity="0.7"
+              transform="rotate(-90 20 200)"
+            >
+              ✦ VERITAS ✦
+            </text>
+          </svg>
+          <svg
+            class="occult-ring ring-mid"
+            viewBox="0 0 400 400"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="200"
+              cy="200"
+              r="140"
+              fill="none"
+              stroke="#C9A84C"
+              stroke-width="1"
+              opacity="0.6"
+            />
+            <!-- Hexagram lines -->
+            <polygon
+              points="200,80 285,240 115,240"
+              fill="none"
+              stroke="#C9A84C"
+              stroke-width="0.8"
+              opacity="0.4"
+            />
+            <polygon
+              points="200,320 115,160 285,160"
+              fill="none"
+              stroke="#8B1A1A"
+              stroke-width="0.8"
+              opacity="0.4"
+            />
+            <!-- Inner circle -->
+            <circle
+              cx="200"
+              cy="200"
+              r="60"
+              fill="none"
+              stroke="#C9A84C"
+              stroke-width="1.5"
+              opacity="0.8"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="50"
+              fill="rgba(13,10,7,0.7)"
+              stroke="#C9A84C"
+              stroke-width="0.5"
+              opacity="0.6"
+            />
+          </svg>
+          <svg
+            class="occult-ring ring-inner"
+            viewBox="0 0 400 400"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="200"
+              cy="200"
+              r="40"
+              fill="none"
+              stroke="#8B1A1A"
+              stroke-width="1"
+              stroke-dasharray="4 4"
+              opacity="0.9"
+            />
+          </svg>
+          <div class="hero-initials">S.T</div>
+        </div>
+
+        <div class="hero-text">
+          <p class="hero-eyebrow">Dossier de Présentation</p>
+          <h1 class="hero-name">Saad<br /><span>Tmimi</span></h1>
+          <p class="hero-title">
+            Étudiant Ingénieur · 4ème Année<br />Informatique & Réseaux — EMSI
+            Tanger
+          </p>
+          <div class="hero-contacts">
+            <a href="mailto:saad.tmimi25@gmail.com" class="contact-pill"
+              >✉ saad.tmimi25@gmail.com</a
+            >
+            <a href="tel:+212663856290" class="contact-pill"
+              >✆ +212 6 63 85 62 90</a
+            >
+            <a
+              href="https://linkedin.com/in/saadtmimi"
+              target="_blank"
+              class="contact-pill"
+              >⬡ LinkedIn</a
+            >
+            <span class="contact-pill">⌖ Tanger, Maroc</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">↓ Descendre</div>
+    </header>
+
+    <main>
+      <!-- PROFIL -->
+      <section id="profil" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Profil</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <p class="profile-text">
+            Étudiant en 4ème année du Cycle Ingénieur en Informatique et Réseaux
+            à l'EMSI, je recherche un stage d'application afin de mettre en
+            pratique mes connaissances et contribuer à des projets innovants en
+            ingénierie informatique. Motivé et rigoureux, je souhaite évoluer
+            dans un environnement stimulant où je pourrai apporter une réelle
+            valeur ajoutée.
+          </p>
+          <div class="qualities-grid">
+            <div class="quality-card">
+              <span class="q-icon">⚙</span>
+              <span>Esprit d'équipe & rigueur</span>
+            </div>
+            <div class="quality-card">
+              <span class="q-icon">◈</span>
+              <span>Curieux & autonome</span>
+            </div>
+            <div class="quality-card">
+              <span class="q-icon">⊕</span>
+              <span>Sens de l'organisation</span>
+            </div>
+            <div class="quality-card">
+              <span class="q-icon">∞</span>
+              <span>Apprentissage continu</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMATION -->
+      <section id="formation" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Formation</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-period">2022 — 2026 (En cours)</div>
+                <h3 class="timeline-role">
+                  Cycle Ingénieur — Informatique & Réseaux
+                </h3>
+                <p class="timeline-place">EMSI · Tanger</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-period">2021 — 2022</div>
+                <h3 class="timeline-role">
+                  Baccalauréat Sciences Mathématiques B
+                </h3>
+                <p class="timeline-place">Lycée Ibn Batouta · Tanger</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Expérience</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Stagiaire Développeur Web</h3>
+                <p class="exp-company">Teachium · Tanger</p>
+              </div>
+              <span class="exp-period">Juil. – Août 2025</span>
+            </div>
+            <ul class="exp-list">
+              <li>
+                Conception et développement d'un site institutionnel complet
+                sous WordPress.
+              </li>
+              <li>
+                Création d'un thème WordPress sur mesure avec intégration des
+                fonctionnalités dynamiques.
+              </li>
+              <li>
+                Mise en place de modules personnalisés, gestion des rôles
+                utilisateurs et optimisation UI/UX.
+              </li>
+              <li>
+                Application des bonnes pratiques SEO — balises meta, structure
+                sémantique, optimisation des images.
+              </li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETS -->
+      <section id="projets" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Projets Académiques</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-glyph">⬡</div>
+              <h3 class="project-name">Blood Donors</h3>
+              <p class="project-desc">
+                Plateforme web de gestion des donneurs et demandes de sang avec
+                authentification sécurisée JWT et suivi en temps réel.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">Laravel</span><span class="tag">PHP</span
+                ><span class="tag">MySQL</span
+                ><span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-glyph">⊕</div>
+              <h3 class="project-name">PharmaGES</h3>
+              <p class="project-desc">
+                Système de gestion de pharmacie — médicaments, stocks et ventes
+                avec alertes de rupture et d'expiration.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">Python</span><span class="tag">Flask</span
+                ><span class="tag">JSON</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-glyph">◈</div>
+              <h3 class="project-name">iShop</h3>
+              <p class="project-desc">
+                Plateforme e-commerce avec espace d'administration pour la
+                gestion du catalogue, stocks et commandes.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">PHP</span><span class="tag">MySQL</span
+                ><span class="tag">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="project-card project-card--featured">
+              <div class="project-glyph">✦</div>
+              <h3 class="project-name">
+                HAPPLANT <span class="award-badge">🏆 1er Prix</span>
+              </h3>
+              <p class="project-desc">
+                Automate d'irrigation intelligent IoT basé sur Arduino —
+                arrosage automatisé selon l'humidité du sol, supervision en
+                temps réel via interface web.
+              </p>
+              <div class="tech-tags">
+                <span class="tag">Arduino</span><span class="tag">C</span
+                ><span class="tag">JavaScript</span
+                ><span class="tag">HiveMQ</span
+                ><span class="tag">ThingSpeak</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPETENCES -->
+      <section id="competences" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Compétences Techniques</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="skills-blocks">
+            <div class="skill-block">
+              <h4 class="skill-block-title">⌨ Programmation</h4>
+              <div class="tech-tags">
+                <span class="tag">Java</span><span class="tag">Python</span
+                ><span class="tag">PHP</span> <span class="tag">JavaScript</span
+                ><span class="tag">C</span><span class="tag">C++</span>
+                <span class="tag">SQL</span><span class="tag">HTML/CSS</span>
+              </div>
+            </div>
+
+            <div class="skill-block">
+              <h4 class="skill-block-title">⚙ Frameworks & Technologies</h4>
+              <div class="tech-tags">
+                <span class="tag">Jakarta EE</span
+                ><span class="tag">Laravel</span><span class="tag">Flask</span>
+                <span class="tag">React</span><span class="tag">Next.js</span
+                ><span class="tag">WordPress</span>
+                <span class="tag">Android</span>
+              </div>
+            </div>
+
+            <div class="skill-block">
+              <h4 class="skill-block-title">◈ Bases de Données</h4>
+              <div class="tech-tags">
+                <span class="tag">MySQL</span><span class="tag">PostgreSQL</span
+                ><span class="tag">Oracle SQL</span>
+                <span class="tag">MongoDB</span><span class="tag">Neo4j</span>
+              </div>
+            </div>
+
+            <div class="skill-block">
+              <h4 class="skill-block-title">∿ Big Data & IA</h4>
+              <div class="tech-tags">
+                <span class="tag">Hadoop</span><span class="tag">MapReduce</span
+                ><span class="tag">Pandas</span> <span class="tag">NumPy</span
+                ><span class="tag">Scikit-learn</span
+                ><span class="tag">Matplotlib</span>
+                <span class="tag">Jupyter</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certifications" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="cert-grid">
+            <div class="cert-item">
+              <span class="cert-issuer">Google</span> Gestion de projet Agile
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">IBM</span> Introduction to NoSQL
+              Databases
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">Microsoft</span> Python Programming
+              Fundamentals
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">UC San Diego</span> Introduction to Big
+              Data
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">Duke University</span> Introduction to
+              Machine Learning
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">HKUST</span> Software Engineering &
+              Project Management
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">EPFL</span> Introduction à la POO (C++)
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">U. Michigan</span> Using Python to
+              Access Web Data
+            </div>
+            <div class="cert-item">
+              <span class="cert-issuer">U. Michigan</span> Interactivity with
+              JavaScript
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DISTINCTIONS -->
+      <section id="distinctions" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Distinctions</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="distinctions-list">
+            <div class="distinction-item">
+              <span class="distinction-rank gold">I</span>
+              <div>
+                <p class="distinction-title">
+                  1er Prix — Hackathon Entrepreneuriat Vert Créatif et Innovant
+                </p>
+                <p class="distinction-project">Projet HAPPLANT</p>
+              </div>
+            </div>
+            <div class="distinction-item">
+              <span class="distinction-rank silver">II</span>
+              <div>
+                <p class="distinction-title">2ème Prix — LSinnovXtech</p>
+                <p class="distinction-project">Projet HAPPLANT</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LANGUES -->
+      <section id="langues" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Langues</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="lang-grid">
+            <div class="lang-card">
+              <p class="lang-name">Français</p>
+              <p class="lang-level">C1 — TCF</p>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 88%"></div>
+              </div>
+            </div>
+            <div class="lang-card">
+              <p class="lang-name">Anglais</p>
+              <p class="lang-level">C1 — ALC</p>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 88%"></div>
+              </div>
+            </div>
+            <div class="lang-card">
+              <p class="lang-name">Arabe</p>
+              <p class="lang-level">Langue maternelle</p>
+              <div class="lang-bar">
+                <div class="lang-fill" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOISIRS / À PROPOS -->
+      <section id="loisirs" class="section reveal">
+        <div class="section-header">
+          <span class="section-glyph">✦</span>
+          <h2 class="section-title">Temps Libre</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="section-body">
+          <div class="hobbies-grid">
+            <div class="hobby-card">
+              <span class="hobby-icon">📖</span>
+              <p class="hobby-name">Lecture</p>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">🚶</span>
+              <p class="hobby-name">Randonnée</p>
+            </div>
+            <div class="hobby-card">
+              <span class="hobby-icon">🌱</span>
+              <p class="hobby-name">Entretien des plantes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-sigil">✦</div>
+        <p class="footer-name">Saad Tmimi</p>
+        <p class="footer-sub">
+          Ingénieur Informatique & Réseaux · Tanger, Maroc
+        </p>
+        <a href="mailto:saad.tmimi25@gmail.com" class="footer-contact"
+          >saad.tmimi25@gmail.com</a
+        >
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
